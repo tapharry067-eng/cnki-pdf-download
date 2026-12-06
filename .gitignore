@@ -1,0 +1,6 @@
+*.pdf
+*.caj
+*.crdownload
+*.part
+.env
+.env.*
