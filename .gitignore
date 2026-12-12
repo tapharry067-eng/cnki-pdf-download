@@ -1,6 +1,21 @@
+# 下载产物
 *.pdf
 *.caj
 *.crdownload
 *.part
+*.tmp
+
+# 环境
 .env
 .env.*
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统
+.DS_Store
+Thumbs.db
